@@ -157,11 +157,7 @@ python main.py
 
 ---
 
-## Author
 
-B. Anadhyanth
-
-B.Tech – Artificial Intelligence and Machine Learning
 
 ---
 
